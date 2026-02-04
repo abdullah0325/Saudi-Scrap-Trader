@@ -4,7 +4,7 @@ import { authOptions } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import cloudinary from '@/lib/cloudinary'
 
-export async function PUT(request: NextRequest, { params }: { params: { id: string } }) {
+export async function PUT(request: NextRequest, context: any) {
   const session = await getServerSession(authOptions)
   if (!session || session.user.role !== 'ADMIN') {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
@@ -12,7 +12,8 @@ export async function PUT(request: NextRequest, { params }: { params: { id: stri
 
   try {
     const formData = await request.formData()
-    const { id } = params
+    const params = await Promise.resolve(context?.params)
+    const id = params?.id as string
 
     const title = formData.get('title') as string
     const arabicTitle = formData.get('arabicTitle') as string
@@ -66,14 +67,15 @@ export async function PUT(request: NextRequest, { params }: { params: { id: stri
   }
 }
 
-export async function DELETE(request: NextRequest, { params }: { params: { id: string } }) {
+export async function DELETE(request: NextRequest, context: any) {
   const session = await getServerSession(authOptions)
   if (!session || session.user.role !== 'ADMIN') {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
   }
 
   try {
-    const { id } = params
+    const params = await Promise.resolve(context?.params)
+    const id = params?.id as string
     await prisma.heroSlide.delete({ where: { id } })
     return NextResponse.json({ success: true })
   } catch (error) {
@@ -82,14 +84,15 @@ export async function DELETE(request: NextRequest, { params }: { params: { id: s
   }
 }
 
-export async function PATCH(request: NextRequest, { params }: { params: { id: string } }) {
+export async function PATCH(request: NextRequest, context: any) {
   const session = await getServerSession(authOptions)
   if (!session || session.user.role !== 'ADMIN') {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
   }
 
   try {
-    const { id } = params
+    const params = await Promise.resolve(context?.params)
+    const id = params?.id as string
     const body = await request.json()
     const updated = await prisma.heroSlide.update({ where: { id }, data: body })
     return NextResponse.json(updated)
