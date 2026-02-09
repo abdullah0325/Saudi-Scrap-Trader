@@ -5,6 +5,7 @@ declare module "next-auth" {
   interface Session {
     user: {
       role: Role
+      id: string
     } & DefaultSession["user"]
   }
 
@@ -28,5 +29,6 @@ declare module "@auth/prisma-adapter" {
 declare module "next-auth/jwt" {
   interface JWT {
     role: Role
+    id: string
   }
 }

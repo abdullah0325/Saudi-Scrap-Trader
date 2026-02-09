@@ -3,8 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --turbopack",
-    "build": "next build --turbopack",
+    "dev": "next dev",
+    "dev:turbo": "next dev --turbopack",
+    "build": "next build",
     "start": "next start",
     "db:seed": "tsx prisma/seed.ts"
   },
@@ -20,6 +21,7 @@
     "multer": "^2.0.2",
     "next": "^15.5.9",
     "next-auth": "^4.24.7",
+    "nodemailer": "^7.0.13",
     "openai": "^4.0.0",
     "react": "19.1.0",
     "react-dom": "19.1.0",

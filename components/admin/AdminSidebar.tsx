@@ -28,6 +28,7 @@ export default function AdminSidebar() {
     { href: '/admin/services', label: 'Services', icon: 'fa-cog' },
     { href: '/admin/team', label: 'Team', icon: 'fa-users' },
     { href: '/admin/messages', label: 'Messages', icon: 'fa-envelope' },
+    { href: '/admin/settings', label: 'Settings', icon: 'fa-sliders-h' },
   ]
 
   const handleNavClick = () => {
@@ -122,7 +123,7 @@ export default function AdminSidebar() {
         {/* Logout Button */}
         <div className="p-4 border-t border-gray-200">
           <button
-            onClick={() => signOut({ callbackUrl: '/admin/login' })}
+            onClick={() => signOut({ callbackUrl: '/login' })}
             className="w-full flex items-center justify-center px-4 py-3 bg-red-600 hover:bg-red-700 text-white rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 text-sm"
           >
             <i className="fas fa-sign-out-alt mr-2"></i>

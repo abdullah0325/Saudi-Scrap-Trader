@@ -55,24 +55,30 @@ export const authOptions: NextAuthOptions = {
     })
   ],
   session: {
-    strategy: "jwt"
+    strategy: "jwt",
+    maxAge: 24 * 60 * 60 // 24 hours
   },
   callbacks: {
     async jwt({ token, user }) {
       if (user) {
         token.role = user.role
+        token.id = user.id
       }
       return token
     },
     async session({ session, token }) {
       if (session.user) {
-        session.user.role = token.role
+        session.user.role = token.role as any
+        session.user.id = token.id as string
+        session.user.email = token.email || session.user.email
       }
       return session
     }
   },
+
   pages: {
-    signIn: "/admin/login"
+    signIn: "/login",
+    error: "/login"
   }
 }
 
