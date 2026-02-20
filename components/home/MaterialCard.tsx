@@ -53,17 +53,47 @@ export default function MaterialCard({ material }: MaterialCardProps) {
       </div>
 
       {/* Content */}
-      <div className="p-6 flex flex-col h-full">
-        <div className="mb-4 flex-grow">
+      <div className="p-6 flex flex-col justify-between h-full min-h-[250px]">
+        <div className="mb-4">
           <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-primary transition-colors">{material.title}</h3>
-          <p className="text-gray-600 text-sm leading-relaxed break-words">{material.description}</p>
+          <p className="text-gray-600 text-sm leading-relaxed break-words line-clamp-3">{material.description}</p>
         </div>
 
-        <div className="mt-4 flex items-center justify-between">
-          <a href="/contact" className="inline-flex items-center text-primary font-semibold hover:text-primary-dark transition-colors">
-            Contact Us
-            <i className="fas fa-arrow-right ml-2"></i>
-          </a>
+        <div className="mt-4 flex flex-col gap-4 flex-shrink-0">
+          <div className="flex flex-wrap items-center gap-2">
+            <a
+              href={`https://wa.me/966583954403?text=${encodeURIComponent('Hello, I am interested in ' + material.title)}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Contact via WhatsApp"
+              className="flex items-center justify-center px-4 py-2 bg-green-500 hover:bg-green-600 text-white rounded-full shadow-sm text-sm font-semibold transition-all"
+              aria-label="WhatsApp"
+            >
+              <i className="fab fa-whatsapp mr-2"></i>
+              WhatsApp
+            </a>
+
+            <a
+              href="tel:+966583954403"
+              title="Call +966583954403"
+              className="flex items-center justify-center px-4 py-2 bg-gray-800 hover:bg-gray-900 text-white rounded-full shadow-sm text-sm font-semibold transition-all"
+              aria-label="Call"
+            >
+              <i className="fas fa-phone-alt mr-2"></i>
+              Call
+            </a>
+
+            <a
+              href="/contact"
+              title="Contact Us"
+              className="flex items-center justify-center px-4 py-2 bg-blue-500 hover:bg-blue-600 text-white rounded-full shadow-sm text-sm font-semibold transition-all"
+              aria-label="Contact"
+            >
+              <i className="fas fa-envelope mr-2"></i>
+              Contact
+            </a>
+          </div>
+
           {material.price && (
             <div className="text-sm text-gray-500">Price: <span className="font-semibold text-gray-900">{material.price}</span></div>
           )}

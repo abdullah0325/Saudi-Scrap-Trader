@@ -193,7 +193,7 @@ export default function Header() {
   }
 
   const whatsappNumber = '966583954403' // Using Baroz's number for WhatsApp
-  const whatsappMessage = encodeURIComponent('Hello Saudi Scrap Trader, I would like to inquire about your scrap services.')
+  const whatsappMessage = encodeURIComponent('Hello Riyadh Scrap Trader, I would like to inquire about your scrap services.')
 
   useEffect(() => {
     const handleScroll = () => {
@@ -222,10 +222,10 @@ export default function Header() {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-3 group">
-            <div className="relative w-12 h-12 flex-shrink-0 bg-white p-2 rounded-lg border border-gray-100 shadow-sm">
+            <div className="relative w-12 h-12 flex-shrink-0 bg-gray-800 p-2 rounded-lg border border-gray-700 shadow-sm">
               <Image
                 src="/logo.png"
-                alt="Saudi Scrap Trader - تاجر الخردة السعودي"
+                alt="Riyadh Scrap Trader - تاجر الخردة السعودي"
                 fill
                 className="object-contain"
                 priority
@@ -233,7 +233,7 @@ export default function Header() {
             </div>
             <div className="hidden sm:block">
               <h1 className="text-lg font-bold text-gray-800 group-hover:text-[#2c3e50] transition-colors">
-                Saudi Scrap Trader
+                Riyadh Scrap Trader
               </h1>
               
             </div>

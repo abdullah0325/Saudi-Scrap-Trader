@@ -100,7 +100,7 @@ export default function WhyChooseUs() {
             <div className="relative h-56 sm:h-64 md:h-80 lg:h-[400px] xl:h-[500px] rounded-lg overflow-hidden shadow-lg bg-gray-100">
               <Image
                 src="/WhatsApp Image 2026-01-14 at 3.17.49 PM.jpeg"
-                alt="Saudi Scrap Trader Process"
+                alt="Riyadh Scrap Trader Process"
                 fill
                 className="object-cover"
               />

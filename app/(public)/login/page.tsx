@@ -312,7 +312,7 @@ export default function LoginPage() {
               <i className="fas fa-lock text-white text-xl"></i>
             </div>
             <h1 className="text-2xl font-bold text-gray-900">Admin Login</h1>
-            <p className="text-gray-600 mt-1 text-sm">Saudi Scrap Trader Dashboard</p>
+            <p className="text-gray-600 mt-1 text-sm">Riyadh Scrap Trader Dashboard</p>
           </div>
 
           {/* Login Form */}
@@ -452,7 +452,7 @@ export default function LoginPage() {
         {/* Footer */}
         <div className="mt-6 text-center">
           <p className="text-xs text-gray-500">
-            © {new Date().getFullYear()} Saudi Scrap Trader
+            © {new Date().getFullYear()} Riyadh Scrap Trader
           </p>
         </div>
       </div>

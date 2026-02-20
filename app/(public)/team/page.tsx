@@ -24,7 +24,7 @@ export default async function TeamPage() {
 
             <div className="mt-6 flex items-center gap-3 justify-center">
               <a
-                href={`https://wa.me/966583954403?text=${encodeURIComponent('Hello Saudi Scrap Trader, I would like to inquire about your team or services.')}`}
+                href={`https://wa.me/966583954403?text=${encodeURIComponent('Hello Riyadh Scrap Trader, I would like to inquire about your team or services.')}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group relative px-4 py-2 sm:px-5 sm:py-3 bg-gradient-to-r from-[#25D366] to-[#1EBEA5] text-white font-bold rounded-lg hover:scale-[1.02] transition-all duration-300 shadow-lg flex items-center justify-center min-w-[120px] sm:min-w-[150px] text-sm sm:text-base"

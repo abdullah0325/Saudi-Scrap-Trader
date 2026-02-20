@@ -390,7 +390,7 @@ export default function ContactSection() {
     }
 
     const whatsappMessage = encodeURIComponent(
-      `Hello Saudi Scrap Trader!\n\n` +
+      `Hello Riyadh Scrap Trader!\n\n` +
       `Name: ${formData.name}\n` +
       `Phone: ${formData.phone}\n` +
       `Email: ${formData.email || 'Not provided'}\n` +

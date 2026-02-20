@@ -63,13 +63,30 @@ export default function ServiceCard({ service }: ServiceCardProps) {
       <div className="p-5">
         <p className="text-gray-700 text-sm leading-relaxed h-16 overflow-hidden">{service.description}</p>
         <div className="mt-4 flex items-center justify-between">
-          <a
-            href="/contact"
-            className="inline-flex items-center px-4 py-2 bg-primary text-white rounded-md font-semibold hover:bg-primary-dark transition-colors"
-          >
-            Get Service
-            <i className="fas fa-arrow-right ml-3"></i>
-          </a>
+          <div className="flex items-center gap-3">
+            <a
+              href={`https://wa.me/966583954403?text=${encodeURIComponent('Hello, I am interested in ' + service.title)}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Contact via WhatsApp"
+              className="inline-flex items-center justify-center px-2.5 py-2 bg-green-500 hover:bg-green-600 text-white rounded-full shadow-sm"
+              aria-label="WhatsApp"
+            >
+              <i className="fab fa-whatsapp text-lg"></i>
+              <span className="ml-2 text-xs font-semibold hidden sm:inline">WhatsApp</span>
+            </a>
+
+            <a
+              href="tel:+966583954403"
+              title="Call +966583954403"
+              className="inline-flex items-center justify-center px-2.5 py-2 bg-gray-800 hover:bg-gray-900 text-white rounded-full shadow-sm"
+              aria-label="Call"
+            >
+              <i className="fas fa-phone-alt text-sm"></i>
+              <span className="ml-2 text-xs font-semibold hidden sm:inline">Call</span>
+            </a>
+          </div>
+
           {service.icon && (
             <div className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-accent text-white">
               <i className={`${service.icon} text-lg`}></i>

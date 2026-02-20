@@ -205,13 +205,13 @@ export default function Footer() {
                 <div className="relative w-10 h-10 flex-shrink-0">
                   <Image
                     src="/logo.png"
-                    alt="Saudi Scrap Trader - تاجر الخردة السعودي"
+                    alt="Riyadh Scrap Trader - تاجر الخردة السعودي"
                     fill
                     className="object-contain"
                   />
                 </div>
                 <div>
-                  <h3 className="text-base font-bold text-white">Saudi Scrap Trader</h3>
+                  <h3 className="text-base font-bold text-white">Riyadh Scrap Trader</h3>
                 </div>
               </div>
               <p className="text-gray-400 text-xs leading-relaxed">

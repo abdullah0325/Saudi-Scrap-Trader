@@ -230,7 +230,7 @@ export default function HeroSection() {
   // Contact information
   const whatsappNumber = '966583954403'
   const phoneNumber = '0531901277'
-  const whatsappMessage = encodeURIComponent('Hello Saudi Scrap Trader, I would like to inquire about your scrap services.')
+  const whatsappMessage = encodeURIComponent('Hello Riyadh Scrap Trader, I would like to inquire about your scrap services.')
   
   // Slides will be loaded from admin API (fallback to static images if none)
   interface Slide { id?: string; title: string; arabicTitle?: string; description?: string; imageUrl: string; buttonText?: string | null; buttonLink?: string | null; active?: boolean; order?: number }

@@ -18,11 +18,11 @@ const roboto = Roboto({
 })
 
 export const metadata: Metadata = {
-  title: 'Saudi Scrap Trader | شركة تجارة الخردة السعودية',
+  title: 'Riyadh Scrap Trader | شركة تجارة الخردة السعودية',
   description: 'We buy all types of scrap materials including metal, plastic, electronics, and industrial waste at competitive prices throughout Saudi Arabia.',
   keywords: 'scrap trader, scrap materials, Saudi Arabia, metal recycling, تاجر الخردة السعودي, شركة تجارة الخردة',
   openGraph: {
-    title: 'Saudi Scrap Trader | شركة تجارة الخردة السعودية',
+    title: 'Riyadh Scrap Trader | شركة تجارة الخردة السعودية',
     description: 'We buy all types of scrap materials including metal, plastic, electronics, and industrial waste at competitive prices throughout Saudi Arabia.',
   },
 }

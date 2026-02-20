@@ -87,7 +87,7 @@ export default function AdminSidebar() {
             <div className="relative w-10 h-10 flex-shrink-0">
               <Image
                 src="/logo.png"
-                alt="Saudi Scrap Trader - تاجر الخردة السعودي"
+                alt="Riyadh Scrap Trader - تاجر الخردة السعودي"
                 fill
                 className="object-contain"
               />

@@ -130,14 +130,14 @@ export default function AboutPage() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <h1 className="text-5xl md:text-7xl font-bold mb-6 drop-shadow-2xl text-[#b87333]">Saudi Scrap Trader</h1>
+            <h1 className="text-5xl md:text-7xl font-bold mb-6 drop-shadow-2xl text-[#b87333]">Riyadh Scrap Trader</h1>
             <p className="text-lg md:text-2xl max-w-3xl mx-auto text-white leading-relaxed font-medium">
               Leading scrap trading and materials supplier in Saudi Arabia — quality, competitive pricing, and reliable pickup services.
             </p>
 
             <div className="mt-6 flex items-center gap-3 justify-center">
               <a
-                href={`https://wa.me/966583954403?text=${encodeURIComponent('Hello Saudi Scrap Trader, I would like to inquire about your services.')}`}
+                href={`https://wa.me/966583954403?text=${encodeURIComponent('Hello Riyadh Scrap Trader, I would like to inquire about your services.')}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group relative px-4 py-2 sm:px-5 sm:py-3 bg-gradient-to-r from-[#25D366] to-[#1EBEA5] text-white font-bold rounded-lg hover:scale-[1.02] transition-all duration-300 shadow-lg flex items-center justify-center min-w-[120px] sm:min-w-[150px] text-sm sm:text-base"
@@ -171,7 +171,7 @@ export default function AboutPage() {
               <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Our Story</h2>
               <div className="space-y-4 text-gray-600 text-lg leading-relaxed">
                 <p>
-                  Saudi Scrap Trader was founded with a vision to revolutionize the scrap trading industry in Saudi Arabia. What started as a small local business has grown into a trusted name known for quality, reliability, and exceptional customer service.
+                  Riyadh Scrap Trader was founded with a vision to revolutionize the scrap trading industry in Saudi Arabia. What started as a small local business has grown into a trusted name known for quality, reliability, and exceptional customer service.
                 </p>
                 <p>
                   Over the years, we have built strong relationships with clients across the region, providing fair, competitive prices for all types of scrap materials. Our commitment to excellence and customer satisfaction has been the cornerstone of our success.
