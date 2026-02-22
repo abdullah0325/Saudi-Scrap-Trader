@@ -42,7 +42,7 @@ export async function PUT(
     const role = formData.get('role') as string
     const phone = formData.get('phone') as string
     const whatsapp = formData.get('whatsapp') as string
-    const email = formData.get('email') as string
+    const facebook = formData.get('facebook') as string
     const image = formData.get('image') as File
 
     const existingMember = await prisma.teamMember.findUnique({
@@ -89,7 +89,7 @@ export async function PUT(
         role,
         phone,
         whatsapp,
-        email: email || null,
+        facebook: facebook || null,
         imageUrl
       }
     })

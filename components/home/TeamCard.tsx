@@ -116,7 +116,7 @@ interface TeamMember {
   role: string
   phone: string
   whatsapp: string
-  email?: string | null
+  facebook?: string | null
   imageUrl: string
 }
 
@@ -189,16 +189,17 @@ export default function TeamCard({ member }: TeamCardProps) {
             <i className="fab fa-whatsapp text-base"></i>
           </a>
           
-          {/* Facebook Button - Subtle blue */}
-          <a
-            href={`https://facebook.com/${member.whatsapp}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="w-12 h-12 bg-gradient-to-br from-sky-500 to-sky-600 hover:from-sky-600 hover:to-sky-700 text-white rounded-full flex items-center justify-center transition-all duration-300 shadow-sm hover:shadow-md hover:scale-110 active:scale-105"
-            aria-label="Facebook"
-          >
-            <i className="fab fa-facebook-f text-base"></i>
-          </a>
+          {member.facebook && (
+            <a
+              href={member.facebook?.startsWith('http') ? member.facebook : `https://facebook.com/${member.facebook}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-12 h-12 bg-gradient-to-br from-sky-500 to-sky-600 hover:from-sky-600 hover:to-sky-700 text-white rounded-full flex items-center justify-center transition-all duration-300 shadow-sm hover:shadow-md hover:scale-110 active:scale-105"
+              aria-label="Facebook"
+            >
+              <i className="fab fa-facebook-f text-base"></i>
+            </a>
+          )}
         </div>
       </div>
     </motion.div>

@@ -115,7 +115,7 @@ model TeamMember {
   role        String
   phone       String
   whatsapp    String
-  email       String?
+  facebook    String?
   imageUrl    String
   active      Boolean  @default(true)
   order       Int      @default(0)

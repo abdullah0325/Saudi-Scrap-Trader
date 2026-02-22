@@ -437,8 +437,8 @@ export default function LoginPage() {
               <i className="fas fa-info-circle mr-1"></i>
               Demo Credentials:
             </p>
-            <p className="text-xs text-blue-800 font-mono">admin@barozkhan.com</p>
-            <p className="text-xs text-blue-800 font-mono">admin123</p>
+            <p className="text-xs text-blue-800 font-mono">saudiscraptrader@gmail.com</p>
+            <p className="text-xs text-blue-800 font-mono">Baroz12345</p>
           </div>
 
           {/* Security Note */}

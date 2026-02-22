@@ -36,7 +36,7 @@ export default function TeamForm({ member, onSuccess, onCancel }: TeamFormProps)
       formData.append('role', data.role)
       formData.append('phone', data.phone)
       formData.append('whatsapp', data.whatsapp)
-      formData.append('email', data.email || '')
+      formData.append('facebook', data.facebook || '')
       formData.append('active', data.active)
       formData.append('order', data.order || '0')
       
@@ -264,14 +264,14 @@ export default function TeamForm({ member, onSuccess, onCancel }: TeamFormProps)
               transition={{ delay: 0.5 }}
             >
               <label className="block text-sm font-bold text-gray-700 mb-3">
-                <i className="fas fa-envelope mr-2 text-primary"></i>
-                Email Address (Optional)
+                <i className="fab fa-facebook mr-2 text-primary"></i>
+                Facebook Profile (Optional)
               </label>
               <input
-                type="email"
-                {...register('email')}
+                type="text"
+                {...register('facebook')}
                 className="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-primary focus:ring-4 focus:ring-primary/20 transition-all duration-300"
-                placeholder="email@example.com"
+                placeholder="facebook.com/username"
               />
             </motion.div>
 

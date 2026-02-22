@@ -10,7 +10,7 @@ interface TeamMember {
   role: string
   phone: string
   whatsapp: string
-  email?: string | null
+  facebook?: string | null
   imageUrl: string
   active: boolean
   order: number
@@ -145,8 +145,8 @@ export default function TeamPage() {
                     </td>
                     <td className="px-4 sm:px-6 py-4 min-w-[140px]">
                       <div className="text-xs sm:text-sm text-gray-900">{member.phone}</div>
-                      {member.email && (
-                        <div className="text-xs text-gray-500 truncate">{member.email}</div>
+                      {member.facebook && (
+                        <div className="text-xs text-gray-500 truncate">{member.facebook}</div>
                       )}
                     </td>
                     <td className="px-4 sm:px-6 py-4 whitespace-nowrap">
@@ -213,15 +213,15 @@ export default function TeamPage() {
                       {member.phone}
                     </a>
                   </div>
-                  {member.email && (
+                  {member.facebook && (
                     <div className="col-span-2">
-                      <p className="text-xs text-gray-500">Email</p>
-                      <a href={`mailto:${member.email}`} className="font-medium text-indigo-600 hover:underline truncate block">
-                        {member.email}
+                      <p className="text-xs text-gray-500">Facebook</p>
+                      <a href={member.facebook?.startsWith('http') ? member.facebook : `https://facebook.com/${member.facebook}`} target="_blank" rel="noopener noreferrer" className="font-medium text-indigo-600 hover:underline truncate block">
+                        {member.facebook}
                       </a>
                     </div>
                   )}
-                  <div className={member.email ? '' : 'col-span-2'}>
+                  <div className={member.facebook ? '' : 'col-span-2'}>
                     <p className="text-xs text-gray-500 mb-1">Status</p>
                     <span className={`inline-flex text-xs leading-5 font-semibold rounded-full px-2 py-1 ${
                       member.active 
@@ -274,7 +274,7 @@ function TeamMemberForm({ member, onSuccess, onCancel }: { member: TeamMember | 
     role: member?.role || '',
     phone: member?.phone || '',
     whatsapp: member?.whatsapp || '',
-    email: member?.email || '',
+    facebook: member?.facebook || '',
     active: member?.active ?? true,
     order: member?.order || 0
   })
@@ -290,7 +290,7 @@ function TeamMemberForm({ member, onSuccess, onCancel }: { member: TeamMember | 
       data.append('role', formData.role)
       data.append('phone', formData.phone)
       data.append('whatsapp', formData.whatsapp)
-      data.append('email', formData.email)
+      data.append('facebook', formData.facebook)
       data.append('active', formData.active.toString())
       data.append('order', formData.order.toString())
       
@@ -415,14 +415,13 @@ function TeamMemberForm({ member, onSuccess, onCancel }: { member: TeamMember | 
 
           <div>
             <label className="block text-sm font-medium text-gray-700 mb-2">
-              Email (Optional)
+              Facebook Profile (Optional)
             </label>
             <input
-              type="email"
-              value={formData.email}
-              onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+              value={formData.facebook}
+              onChange={(e) => setFormData({ ...formData, facebook: e.target.value })}
               className="w-full px-4 py-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#0a5c36] focus:border-[#0a5c36]"
-              placeholder="email@example.com"
+              placeholder="facebook.com/username"
             />
           </div>
         </div>

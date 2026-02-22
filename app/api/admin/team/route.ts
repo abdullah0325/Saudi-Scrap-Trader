@@ -31,7 +31,7 @@ export async function POST(request: NextRequest) {
     const role = formData.get('role') as string
     const phone = formData.get('phone') as string
     const whatsapp = formData.get('whatsapp') as string
-    const email = formData.get('email') as string
+    const facebook = formData.get('facebook') as string
     const image = formData.get('image') as File
 
     let imageUrl = ''
@@ -69,7 +69,7 @@ export async function POST(request: NextRequest) {
         role,
         phone,
         whatsapp,
-        email: email || null,
+        facebook: facebook || null,
         imageUrl,
         order: 0
       }
